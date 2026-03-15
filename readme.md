@@ -105,5 +105,3 @@ Technologies Used
 • Python 3
 • Standard Python libraries (random, time, statistics)
 • Command line execution
-
-Author
